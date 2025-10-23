@@ -1,0 +1,10 @@
+[
+  { "name": "Dr. Thompson", "role": "GP", "sessions_per_week": 8, "is_active": true },
+  { "name": "Dr. Wilson", "role": "GP", "sessions_per_week": 7, "is_active": true },
+  { "name": "Nurse Patterson", "role": "Nurse", "sessions_per_week": 10, "is_active": true },
+  { "name": "Admin Lewis", "role": "Admin", "sessions_per_week": 5, "is_active": true },
+  { "name": "Dr. Singh", "role": "GP", "sessions_per_week": 6, "is_active": true },
+  { "name": "Nurse Davis", "role": "Nurse", "sessions_per_week": 8, "is_active": true },
+  { "name": "Admin Bell", "role": "Admin", "sessions_per_week": 4, "is_active": true }
+]
+

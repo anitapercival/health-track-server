@@ -1,0 +1,9 @@
+[
+  { "clinician_id": 1, "type": "prescription", "status": "open", "created_at": "2025-10-22T08:00:00Z" },
+  { "clinician_id": 2, "type": "referral", "status": "completed", "created_at": "2025-10-21T09:00:00Z", "completed_at": "2025-10-22T10:00:00Z" },
+  { "clinician_id": 3, "type": "results_review", "status": "open", "created_at": "2025-10-22T11:00:00Z" },
+  { "clinician_id": 5, "type": "prescription", "status": "completed", "created_at": "2025-10-23T09:00:00Z", "completed_at": "2025-10-23T10:00:00Z" },
+  { "clinician_id": 6, "type": "referral", "status": "open", "created_at": "2025-10-23T11:00:00Z" },
+  { "clinician_id": 2, "type": "results_review", "status": "open", "created_at": "2025-10-24T08:30:00Z" }
+]
+

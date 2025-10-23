@@ -1,0 +1,55 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Clinician {
+  id              Int           @id @default(autoincrement())
+  name            String
+  role            String
+  sessionsPerWeek Int
+  isActive        Boolean       @default(true)
+
+  adminTasks      AdminTask[]
+  appointments    Appointment[]
+}
+
+model Patient {
+  id              Int           @id @default(autoincrement())
+  name            String
+  nhsNumber       String        @unique
+  ageBand         String
+  gender          String
+  deprivationIndex Int
+
+  appointments    Appointment[]
+}
+
+model Appointment {
+  id              Int           @id @default(autoincrement())
+  patientId       Int
+  clinicianId     Int
+  appointmentDate DateTime
+  appointmentTime String
+  durationMinutes Int
+  type            String
+  status          String
+
+  patient   Patient   @relation(fields: [patientId], references: [id])
+  clinician Clinician @relation(fields: [clinicianId], references: [id])
+}
+
+model AdminTask {
+  id          Int       @id @default(autoincrement())
+  clinicianId Int
+  type        String
+  status      String
+  createdAt   DateTime
+  completedAt DateTime?
+
+  clinician Clinician @relation(fields: [clinicianId], references: [id])
+}
